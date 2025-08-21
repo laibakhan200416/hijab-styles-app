@@ -24,3 +24,4 @@ Enable Email/Password in Firebase Authentication.
 If you want auto `avgRating` and `reviewCount`, add Firebase Functions from the canvas doc, or compute on client.
 
 Enjoy! 🎉
+"# hijab-styles-app" 
